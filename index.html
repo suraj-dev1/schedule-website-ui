@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bento Timeline Schedule</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="schedule">
+
+  <!-- SESSION SWITCHER -->
+  <div class="session-switcher">
+    <button data-session="session1" class="active sweep-btn">Session 1</button>
+    <button data-session="session2" class="sweep-btn">Session 2</button>
+    <button data-session="session3" class="sweep-btn">Session 3</button>
+  </div>
+
+  <!-- TIME STRIP -->
+  <div class="time-strip">
+    <input type="range" id="timeSlider" min="0" max="3" step="1" value="0">
+    <div class="time-labels"></div>
+
+    <div class="timeline-controls">
+      <button id="prevBtn" class="sweep-btn">Previous</button>
+      <button id="nextBtn" class="sweep-btn">Next</button>
+    </div>
+  </div>
+
+  <!-- CONTENT PANEL -->
+  <div class="session-panel">
+    <div class="bento-grid">
+
+      <div class="tile title-tile">
+        <h2 id="sessionTitle"></h2>
+      </div>
+
+      <div class="tile time-tile">
+        <span id="sessionTime"></span>
+      </div>
+
+      <div class="tile desc-tile">
+        <p id="sessionDesc"></p>
+        <button class="sweep-btn details-btn">More Details</button>
+      </div>
+
+      <div class="tile speaker-tile">
+        <div class="speaker-flex">
+          <div>
+            <strong id="speakerName"></strong>
+            <span id="speakerRole"></span>
+          </div>
+          <button class="sweep-btn profile-btn">View Profile</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
