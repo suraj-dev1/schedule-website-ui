@@ -7,9 +7,7 @@ html, body {
   height: 100%;
 }
 
-/* =========================
-   THEME VARIABLES
-========================= */
+
 :root {
   --bg1: #eef2ff;
   --bg2: #f0f9ff;
@@ -28,9 +26,7 @@ html, body {
   --shadow-hover: 0 25px 60px rgba(0, 0, 0, 0.08);
 }
 
-/* =========================
-   BACKGROUND
-========================= */
+
 body {
   font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--text-main);
@@ -51,7 +47,7 @@ body {
   overflow: hidden;
 }
 
-/* Liquid Blobs */
+
 body::before,
 body::after {
   content: "";
@@ -77,18 +73,14 @@ body::after {
   right: -150px;
 }
 
-/* =========================
-   CONTAINER
-========================= */
+
 .schedule {
   width: min(1000px, 92vw);
   position: relative;
   z-index: 2;
 }
 
-/* =========================
-   SESSION SWITCHER
-========================= */
+
 .session-switcher {
   display: flex;
   justify-content: center;
@@ -127,9 +119,7 @@ body::after {
   background: linear-gradient(to right, var(--accent), var(--accent-light));
 }
 
-/* =========================
-   TIME STRIP
-========================= */
+
 .time-strip {
   background: var(--surface);
   backdrop-filter: blur(25px);
@@ -140,7 +130,7 @@ body::after {
   border: 1px solid rgba(255,255,255,0.5);
 }
 
-/* Slider */
+
 input[type="range"] {
   width: 100%;
   appearance: none;
@@ -183,18 +173,14 @@ input[type="range"]::-webkit-slider-thumb:hover {
   color: var(--text-muted);
 }
 
-/* =========================
-   NAVIGATION BUTTONS
-========================= */
+
 .timeline-controls {
   margin-top: 20px;
   display: flex;
   justify-content: space-between;
 }
 
-/* =========================
-   SWEEP EFFECT BUTTONS
-========================= */
+
 .sweep-btn {
   position: relative;
   overflow: hidden;
@@ -235,7 +221,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   cursor: not-allowed;
 }
 
-/* Special Session 2 Color */
+
 .session-switcher button:nth-child(2)::before {
   background: linear-gradient(
     to right,
@@ -244,9 +230,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   );
 }
 
-/* =========================
-   PANEL
-========================= */
+
 .session-panel {
   max-width: 900px;
   margin: 0 auto;
@@ -259,9 +243,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   gap: 20px;
 }
 
-/* =========================
-   TILES
-========================= */
+
 .tile {
   background: var(--glass);
   backdrop-filter: blur(20px);
@@ -302,7 +284,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   line-height: 1.7;
 }
 
-/* Speaker Layout */
+
 .speaker-flex {
   display: flex;
   justify-content: space-between;
@@ -324,9 +306,7 @@ input[type="range"]::-webkit-slider-thumb:hover {
   margin-bottom: 4px;
 }
 
-/* =========================
-   ANIMATIONS
-========================= */
+
 @keyframes gradientShift {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }

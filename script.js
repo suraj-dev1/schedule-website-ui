@@ -10,7 +10,7 @@ const speaker = document.getElementById("speakerName");
 const role = document.getElementById("speakerRole");
 const timeLabelsContainer = document.querySelector(".time-labels");
 
-const sessionBlocks = { /* same session data as before */ 
+const sessionBlocks = {  
   session1:{items:[
     { time:"08:50 – 09:15", title:"Opening & Welcome", desc:"Introduction to the conference themes.", speaker:"Host", role:"Moderator"},
     { time:"09:15 – 09:45", title:"Designing for Climate", desc:"Adapting architecture to climate realities.", speaker:"Alex Morgan", role:"Architect"},
